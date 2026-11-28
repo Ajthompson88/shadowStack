@@ -1,6 +1,7 @@
 // src/components/Header.jsx
 const sections = [
   { label: "Work", href: "#work" },
+  { label: "Case Studies", href: "#case-studies" },
   { label: "Approach", href: "#approach" },
   { label: "About", href: "#about" },
   { label: "Background", href: "#background" },
