@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Layout from "./layout/Layout";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -14,6 +15,7 @@ import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
+<<<<<<< HEAD
   <Layout>
     <Header />
     <Hero />
@@ -29,4 +31,20 @@ export default function App() {
     { <Analytics /> }
   </Layout>
 );
+=======
+    <Layout>
+      <Header />
+      <Hero />
+      <Projects />
+      <WorkMethod />
+      <About />
+      <Experience />
+      <Skills />
+      <Certificates />
+      <Contact />
+      <Footer />
+      <Analytics />
+    </Layout>
+  );
+>>>>>>> origin/main
 }
