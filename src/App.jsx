@@ -11,11 +11,10 @@ import Experience from "./components/Experience";
 import WorkMethod from "./components/WorkMethod";
 import Certificates from "./components/Certificates";
 import CaseStudies from "./components/CaseStudies";
-import { Analytics } from "@vercel/analytics/react";
+
 
 export default function App() {
   return (
-<<<<<<< HEAD
   <Layout>
     <Header />
     <Hero />
@@ -31,20 +30,4 @@ export default function App() {
     { <Analytics /> }
   </Layout>
 );
-=======
-    <Layout>
-      <Header />
-      <Hero />
-      <Projects />
-      <WorkMethod />
-      <About />
-      <Experience />
-      <Skills />
-      <Certificates />
-      <Contact />
-      <Footer />
-      <Analytics />
-    </Layout>
-  );
->>>>>>> origin/main
 }
