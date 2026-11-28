@@ -59,6 +59,116 @@ body {
     @apply rounded-lg border border-white/10 bg-noir-950/70 p-3.5 font-normal text-white placeholder:text-slate-600 focus:border-blueglow/60 focus:outline-none focus:ring-2 focus:ring-blueglow/20;
   }
 }
+/* ========================================
+   Technical Case Study Content
+   ======================================== */
+
+.case-study-content {
+  @apply text-base leading-7 text-slate-300;
+  overflow-wrap: anywhere;
+}
+
+/* Headings */
+.case-study-content h1 {
+  @apply mt-8 mb-6 font-display text-3xl font-bold text-white;
+}
+
+.case-study-content h2 {
+  @apply mt-10 mb-4 border-b border-white/10 pb-3
+         font-display text-2xl font-semibold text-white;
+}
+
+.case-study-content h3 {
+  @apply mt-6 mb-3 text-xl font-semibold text-white;
+}
+
+.case-study-content h4 {
+  @apply mt-4 mb-2 font-semibold text-white;
+}
+
+/* Paragraphs and emphasis */
+.case-study-content p {
+  @apply mb-4 leading-7;
+}
+
+.case-study-content strong {
+  @apply font-semibold text-white;
+}
+
+/* Lists */
+.case-study-content ul {
+  @apply mb-6 list-disc space-y-2 pl-6;
+}
+
+.case-study-content ol {
+  @apply mb-6 list-decimal space-y-2 pl-6;
+}
+
+/* Links */
+.case-study-content a {
+  @apply text-blueglow underline underline-offset-4
+         transition-colors hover:text-blueglow-light;
+}
+
+/* Inline code */
+.case-study-content :not(pre) > code {
+  @apply rounded border border-white/10 bg-noir-950
+         px-1.5 py-0.5 font-mono text-sm text-blueglow;
+}
+
+/* Code blocks */
+.case-study-content pre {
+  @apply my-6 overflow-x-auto rounded-lg border
+         border-white/10 bg-noir-950 p-4;
+}
+
+.case-study-content pre code {
+  @apply font-mono text-sm leading-6 text-slate-300;
+  overflow-wrap: normal;
+}
+
+/* Blockquotes */
+.case-study-content blockquote {
+  @apply my-6 border-l-4 border-blueglow
+         bg-blueglow/5 py-3 pl-4 pr-4 italic;
+}
+
+.case-study-content blockquote p {
+  @apply mb-0;
+}
+
+/* Tables */
+.case-study-content table {
+  @apply my-6 w-full border-collapse text-left text-sm;
+}
+
+.case-study-content th {
+  @apply border border-white/10 bg-white/5
+         p-3 font-semibold text-white;
+}
+
+.case-study-content td {
+  @apply border border-white/10 p-3 text-slate-300;
+}
+
+.case-study-content tr:nth-child(even) {
+  @apply bg-white/[0.02];
+}
+
+/* Horizontal rules */
+.case-study-content hr {
+  @apply my-8 border-white/10;
+}
+
+/* Images */
+.case-study-content img {
+  @apply my-6 max-w-full rounded-lg border border-white/10;
+}
+
+/* Keyboard accessibility */
+.case-study-content a:focus-visible {
+  @apply rounded outline outline-2 outline-offset-4 outline-blueglow;
+}
 
 .hero-grid {
   background-image:
